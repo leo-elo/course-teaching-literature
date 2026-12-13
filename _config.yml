@@ -1,7 +1,7 @@
 title: "Teaching Literature"
 description: "English 5150, Spring 2022"
-baseurl: "/course-teaching-literature"
-url: "https://leo-elo.github.io"
+baseurl: "/courses/course-teaching-literature"
+url: "https://leonardoflores.net"
 
 markdown: kramdown
 permalink: /:slug/
